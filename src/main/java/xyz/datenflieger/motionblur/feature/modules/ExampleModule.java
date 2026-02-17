@@ -1,8 +1,9 @@
-package com.dwarslooper.cactus.addon_template.feature.modules;
+package xyz.datenflieger.motionblur.feature.modules;
 
-import com.dwarslooper.cactus.addon_template.AddonTemplateMain;
+import xyz.datenflieger.motionblur.MotionblurMain;
 import com.dwarslooper.cactus.client.event.EventHandler;
 import com.dwarslooper.cactus.client.event.impl.ClientTickEvent;
+import com.dwarslooper.cactus.client.feature.module.Category;
 import com.dwarslooper.cactus.client.feature.module.Module;
 import com.dwarslooper.cactus.client.systems.config.settings.group.SettingGroup;
 import com.dwarslooper.cactus.client.systems.config.settings.impl.BooleanSetting;
@@ -18,7 +19,7 @@ public class ExampleModule extends Module {
 	public final Setting<Boolean> sendGreetings = exampleGroup.add(new BooleanSetting("sendGreetings", true));
 
 	public ExampleModule() {
-		super("exampleModule", AddonTemplateMain.CATEGORY, new Options());
+		super("exampleModule", (Category) null, new Options());
 	}
 
 	@Override

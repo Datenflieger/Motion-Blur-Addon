@@ -1,22 +1,16 @@
 package xyz.datenflieger.motionblur;
 
-import xyz.datenflieger.motionblur.feature.commands.ExampleCommand;
+
 import xyz.datenflieger.motionblur.feature.modules.ExampleModule;
 import com.dwarslooper.cactus.client.addon.v2.ICactusAddon;
 import com.dwarslooper.cactus.client.addon.v2.RegistryBus;
-import com.dwarslooper.cactus.client.feature.command.Command;
-import com.dwarslooper.cactus.client.feature.module.Category;
 import com.dwarslooper.cactus.client.feature.module.Module;
-
-import net.minecraft.world.item.Items;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class AddonTemplateMain implements ICactusAddon {
+public class MotionblurMain implements ICactusAddon {
 
-	public static final Logger LOGGER = LoggerFactory.getLogger("Cactus Addon Template");
-
-	public static final Category CATEGORY = new Category("exampleCategory", Items.DIAMOND.getDefaultInstance());
+	public static final Logger LOGGER = LoggerFactory.getLogger("Cactus Motion Blur");
 
 	@Override
 	public void onInitialize(RegistryBus registryBus) {
@@ -24,12 +18,9 @@ public class AddonTemplateMain implements ICactusAddon {
 		// which will be used to register new features and content
 
 		LOGGER.info("Hello, Cactus!");
-
-		registryBus.register(Category.class, ctx -> CATEGORY);
 		registryBus.register(Module.class, ctx -> new ExampleModule());
-		registryBus.register(Command.class, ctx -> new ExampleCommand());
 
-		LOGGER.info("Template Addon successfully loaded!");
+		LOGGER.info("Motionblur Addon successfully loaded!");
 	}
 
 	@Override
