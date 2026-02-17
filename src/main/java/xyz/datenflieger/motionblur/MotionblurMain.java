@@ -1,13 +1,12 @@
-package com.dwarslooper.cactus.addon_template;
+package xyz.datenflieger.motionblur;
 
-import com.dwarslooper.cactus.addon_template.feature.commands.ExampleCommand;
-import com.dwarslooper.cactus.addon_template.feature.modules.ExampleModule;
+import xyz.datenflieger.motionblur.feature.commands.ExampleCommand;
+import xyz.datenflieger.motionblur.feature.modules.ExampleModule;
 import com.dwarslooper.cactus.client.addon.v2.ICactusAddon;
 import com.dwarslooper.cactus.client.addon.v2.RegistryBus;
 import com.dwarslooper.cactus.client.feature.command.Command;
 import com.dwarslooper.cactus.client.feature.module.Category;
 import com.dwarslooper.cactus.client.feature.module.Module;
-import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.world.item.Items;
 import org.slf4j.Logger;
