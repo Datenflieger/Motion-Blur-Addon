@@ -1,9 +1,14 @@
 {
-  "module_categories.exampleCategory": "Example",
-  "modules.exampleModule.name": "Example Module",
-  "modules.exampleModule.description": "This is an example module",
-  "modules.exampleModule.groups.example": "Example Group",
-  "modules.exampleModule.settings.sendGreetings.name": "Send Greetings",
-  "modules.exampleModule.settings.sendGreetings.description": "If greetings should be sent into chat when the module is toggled",
-  "commands.example.name": "Example Command"
+  "modules.motion_blur.name": "Motion Blur",
+  "modules.motion_blur.description": "Applies camera-based motion blur using the original shader pipeline.",
+  "modules.motion_blur.settings.refreshRateScaling.name": "Use Refresh Rate Scaling",
+  "modules.motion_blur.settings.refreshRateScaling.description": "Scale strength by FPS relative to your monitor refresh rate.",
+  "modules.motion_blur.settings.depthBlur.name": "Use Depth Blur",
+  "modules.motion_blur.settings.depthBlur.description": "Use depth reprojection for world motion. Disabled automatically with active Iris shader packs.",
+  "modules.motion_blur.settings.motionBlurStrength.name": "Motion Blur Strength",
+  "modules.motion_blur.settings.motionBlurStrength.description": "Integer blur intensity in centi-steps (100 = 1.0 strength).",
+  "modules.motion_blur.settings.blurAlgorithm.name": "Blur Algorithm",
+  "modules.motion_blur.settings.blurAlgorithm.description": "Backwards improves continuity. Centered improves visual uniformity and perceived responsiveness.",
+  "modules.motion_blur.settings.blurAlgorithm.backwards": "Backwards",
+  "modules.motion_blur.settings.blurAlgorithm.centered": "Centered"
 }

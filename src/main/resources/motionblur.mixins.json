@@ -3,7 +3,9 @@
 	"package": "xyz.datenflieger.motionblur.injection.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+		"PostChainAccessor",
+		"PostPassAccessor",
+		"LevelRendererMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -1,7 +1,7 @@
 package xyz.datenflieger.motionblur;
 
 
-import xyz.datenflieger.motionblur.feature.modules.ExampleModule;
+import xyz.datenflieger.motionblur.feature.modules.MotionBlurModule;
 import com.dwarslooper.cactus.client.addon.v2.ICactusAddon;
 import com.dwarslooper.cactus.client.addon.v2.RegistryBus;
 import com.dwarslooper.cactus.client.feature.module.Module;
@@ -14,11 +14,7 @@ public class MotionblurMain implements ICactusAddon {
 
 	@Override
 	public void onInitialize(RegistryBus registryBus) {
-		// This is called when the addon is initialized. It provides a RegistryBus
-		// which will be used to register new features and content
-
-		LOGGER.info("Hello, Cactus!");
-		registryBus.register(Module.class, ctx -> new ExampleModule());
+		registryBus.register(Module.class, ctx -> new MotionBlurModule());
 
 		LOGGER.info("Motionblur Addon successfully loaded!");
 	}
